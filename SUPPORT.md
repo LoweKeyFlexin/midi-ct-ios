@@ -6,7 +6,7 @@ title: MIDI CT Support
 
 ## Getting started
 
-1. Plug your MIDI keyboard into your iPhone, iPad, or Mac. For a wireless one, open Settings > Keyboard > Pair.
+1. Plug your MIDI keyboard into your iPhone, iPad, or Mac. For a wireless one, open Settings > Your keyboard > Pair.
 2. Play. The keys light up on screen and you hear a piano.
 
 No keyboard? Tap the keys on screen, or choose Songs > Play a song.
@@ -30,7 +30,7 @@ Bluetooth headphones and speakers add a delay. Use the built-in speaker or wired
 
 ### My keyboard looks different
 
-Open Settings > Keyboard > Another keyboard. You can set the number of keys, or add a photo of your own keyboard and line up the keys.
+Open Settings > Keys and buttons > Another keyboard. You can set the number of keys, or add a photo of your own keyboard and line up the keys.
 
 ### What do Sustain, Transpose, and the other controls do?
 
