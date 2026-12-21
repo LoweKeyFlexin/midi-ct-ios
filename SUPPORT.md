@@ -34,7 +34,7 @@ Open Settings > Keyboard > Another keyboard. You can set the number of keys, or 
 
 ### What do Sustain, Transpose, and the other controls do?
 
-Help explains every control and everything on the screen. You can open it from the main menu button.
+Help explains every control and everything on the screen. Open it from Songs > Help or from Settings.
 
 ### What music can I import?
 
