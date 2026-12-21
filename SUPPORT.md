@@ -11,22 +11,51 @@ title: MIDI CT Support
 
 No keyboard? Tap the keys on screen, or choose Songs > Play a song.
 
-## Common questions
+## Fix a problem
+
+**Start here:** in the app, open **Settings > Live monitor**, then plug in your keyboard and press a key. The monitor shows what gets connected and what it sends, as it happens.
+
+| What you see in Live monitor | What it means |
+|---|---|
+| Nothing when you plug in | The cable, adapter, or power. See below. |
+| Something appears, but not as a MIDI keyboard | The keyboard may be in another mode. Look for "MIDI mode" or "USB mode" in its manual. |
+| It appears, but nothing when you press a key | Check Settings > Your keyboard. If another one is chosen, pick **All of them**. |
+| Keys show up, but no sound | See "No sound" below. |
 
 ### It says "No MIDI device plugged in"
 
-- Use a cable that carries data. Some cables only charge.
-- iPhones and iPads with a Lightning port need Apple's Lightning to USB adapter.
-- Unplug the keyboard, wait a few seconds, and plug it back in.
-- For Bluetooth, pair inside the app, not in the device's own Bluetooth settings.
+1. Try another cable. Many USB cables only charge and carry no data.
+2. If your iPhone or iPad has a Lightning port, use Apple's Lightning to USB adapter.
+3. Plug straight in, without a hub. Some hubs don't give a keyboard enough power.
+4. Unplug it, wait a few seconds, and plug it back in.
 
-### Keys light up but there is no sound
+### My Bluetooth keyboard won't connect
 
-Turn up the volume and check whether sound is going to headphones or another speaker.
+1. Pair it in the app, in Settings > Your keyboard > Pair. Don't use the device's own Bluetooth settings.
+2. Make sure Bluetooth is on and MIDI CT is allowed to use it. On iPhone and iPad, look in Settings > Privacy & Security > Bluetooth. On Mac, look in System Settings > Privacy & Security > Bluetooth.
+3. Disconnect the keyboard from any other phone, tablet, or computer.
+
+### No sound
+
+Turn up your device's volume and the volume in Settings. Check whether sound is going to headphones or another speaker.
 
 ### The sound is late
 
 Bluetooth headphones and speakers add a delay. Use the built-in speaker or wired headphones.
+
+### The wrong keys light up
+
+Open Settings > Keys and buttons. Next to Far-left key, tap Set, then press the far-left key on your keyboard.
+
+### A button on my keyboard does nothing
+
+Open Settings > Keys and buttons, tap Learn beside it, then use it. Some buttons, often Octave and Transpose, work inside the keyboard and tell the app nothing.
+
+### A note is stuck
+
+Open Settings > Keys and buttons > Stop all notes.
+
+## Common questions
 
 ### My keyboard looks different
 
@@ -48,8 +77,10 @@ MIDI CT collects nothing. Read the [Privacy Policy](./PRIVACY_POLICY).
 
 **[lowekeyflexin@gmail.com](mailto:lowekeyflexin@gmail.com?subject=MIDI%20CT%20Support)**
 
-If something isn't working, include your device model, its iOS, iPadOS, or macOS version, your keyboard's name, and what you saw.
+Tell us what went wrong and which iPhone, iPad, or Mac you have. Then attach the report from **Settings > Live monitor > Share report**. It lists the app version, your connected devices, and what your keyboard sent. The app never sends it by itself.
 
 Aaron Lowe
+
+Sounds and music symbols: [Credits](./CREDITS)
 
 MIDI CT is not affiliated with or endorsed by any keyboard maker.
