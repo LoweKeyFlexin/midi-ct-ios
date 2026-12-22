@@ -105,7 +105,7 @@ Help explains every control and everything on the screen. Open it from Settings.
 
 ### Can I play with my computer keyboard?
 
-Yes. The letters are shown on the piano keys. Z and X change octave. To see the whole computer keyboard instead, open Settings > Appearance > Keyboard.
+Yes. The letters are shown on the piano keys. Z and X change octave. To see the whole computer keyboard instead, open Settings > Appearance > Keyboard picture.
 
 ### What music can I import?
 
