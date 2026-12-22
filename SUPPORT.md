@@ -14,7 +14,7 @@ No MIDI keyboard is needed. Tap the keys on screen, or use a computer keyboard.
 
 1. Connect it with a USB cable that carries data, not just power. On an iPhone or iPad with a Lightning port, add Apple's Lightning to USB adapter. For a wireless one, open **Settings > Your keyboard > Pair**.
 2. Play. The keys light up on screen and you hear a piano. There's nothing to install.
-3. To pick another song, open **Settings > Songs**. To change the sound, open **Settings > Piano**.
+3. To pick another song, open **Menu > Songs**. To change the sound, open **Settings > Piano**.
 
 ### Which keyboards work?
 
@@ -99,7 +99,7 @@ Help explains every control and everything on the screen. Open it from Settings.
 
 ### Can I use Settings without touching the screen?
 
-- **Game controller:** Menu opens the main menu, with Demo, Songs and Settings. Move with the d-pad or left stick, change a setting with left and right, select with A, go back with B.
+- **Game controller:** Menu opens the main menu: Songs, Free play, Demo and Settings. Move with the d-pad or left stick, change a setting with left and right, select with A, go back with B.
 - **Computer keyboard:** Tab or Esc opens the menu. Move with the arrow keys or W, A, S, D. Select with Return or F, and go back with Esc or K.
 - **MIDI keyboard with a stick:** open Settings, then push the stick to move. After that, the far-right key selects or changes a setting, and the far-left key goes back.
 
