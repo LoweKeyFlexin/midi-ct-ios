@@ -9,11 +9,11 @@ title: MIDI CT Support
 1. Plug your MIDI keyboard into your iPhone, iPad, or Mac. For a wireless one, open Settings > Your keyboard > Pair.
 2. Play. The keys light up on screen and you hear a piano.
 
-No keyboard? Tap the keys on screen, or choose Songs > Play a song.
+No keyboard? Tap the keys on screen, or open Songs, choose Hear it and pick a song.
 
 ## Fix a problem
 
-**Start here:** in the app, open **Settings > Live monitor**, then plug in your keyboard and press a key. The monitor shows what gets connected and what it sends, as it happens.
+**Start here:** in the app, open **Settings > Your keyboard > Live monitor**, then plug in your keyboard and press a key. The monitor shows what gets connected and what it sends, as it happens.
 
 | What you see in Live monitor | What it means |
 |---|---|
@@ -22,7 +22,7 @@ No keyboard? Tap the keys on screen, or choose Songs > Play a song.
 | It appears, but nothing when you press a key | Check Settings > Your keyboard. If another one is chosen, pick **All of them**. |
 | Keys show up, but no sound | See "No sound" below. |
 
-### It says "No MIDI device plugged in"
+### My keyboard doesn't show up
 
 1. Try another cable. Many USB cables only charge and carry no data.
 2. If your iPhone or iPad has a Lightning port, use Apple's Lightning to USB adapter.
@@ -63,11 +63,11 @@ Open Settings > Keys and buttons > Another keyboard. You can set the number of k
 
 ### What do Sustain, Transpose, and the other controls do?
 
-Help explains every control and everything on the screen. Open it from Songs > Help or from Settings.
+Help explains every control and everything on the screen. Open it from Settings.
 
 ### Can I use Settings without touching the screen?
 
-- **Game controller:** Menu opens Settings. Move with the d-pad or left stick, change a setting with left and right, select with A, go back with B.
+- **Game controller:** Menu opens the main menu, with Songs and Settings. Move with the d-pad or left stick, change a setting with left and right, select with A, go back with B.
 - **Computer keyboard:** arrow keys, Return, and Esc.
 - **MIDI keyboard with a stick:** open Settings, then push the stick to move. After that, the far-right key selects and the far-left key goes back.
 
