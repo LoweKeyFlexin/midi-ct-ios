@@ -65,6 +65,12 @@ Open Settings > Keys and buttons > Another keyboard. You can set the number of k
 
 Help explains every control and everything on the screen. Open it from Songs > Help or from Settings.
 
+### Can I use Settings without touching the screen?
+
+- **Game controller:** Menu opens Settings. Move with the d-pad or left stick, change a setting with left and right, select with A, go back with B.
+- **Computer keyboard:** arrow keys, Return, and Esc.
+- **MIDI keyboard with a stick:** open Settings, then push the stick to move. After that, the far-right key selects and the far-left key goes back.
+
 ### What music can I import?
 
 MIDI files (.mid) and MusicXML scores (.musicxml, .xml, .mxl).
