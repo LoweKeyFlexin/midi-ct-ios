@@ -9,7 +9,7 @@ title: MIDI CT Support
 1. Plug your MIDI keyboard into your iPhone, iPad, or Mac. For a wireless one, open Settings > Your keyboard > Pair.
 2. Play. The keys light up on screen and you hear a piano.
 
-No keyboard? Tap the keys on screen, or open Songs, choose Hear it and pick a song.
+No keyboard? Tap the keys on screen, or tap the title at the top, choose Hear it and pick a song.
 
 ## Fix a problem
 
@@ -45,21 +45,21 @@ Bluetooth headphones and speakers add a delay. Use the built-in speaker or wired
 
 ### The wrong keys light up
 
-Open Settings > Keys and buttons. Next to Far-left key, tap Set, then press the far-left key on your keyboard.
+Open Settings > Your keyboard > Keys and buttons. Next to Far-left key, tap Set, then press the far-left key on your keyboard.
 
 ### A button on my keyboard does nothing
 
-Open Settings > Keys and buttons, tap Learn beside it, then use it. Some buttons, often Octave and Transpose, work inside the keyboard and tell the app nothing.
+Open Settings > Your keyboard > Keys and buttons, tap Learn beside it, then use it. Some buttons, often Octave and Transpose, work inside the keyboard and tell the app nothing.
 
 ### A note is stuck
 
-Open Settings > Keys and buttons > Stop all notes.
+Open Settings > Your keyboard > Keys and buttons > Stop all notes.
 
 ## Common questions
 
 ### My keyboard looks different
 
-Open Settings > Keys and buttons > Another keyboard. You can set the number of keys, or add a photo of your own keyboard and line up the keys.
+Open Settings > Your keyboard > Keys and buttons > Another keyboard. You can set the number of keys, or add a photo of your own keyboard and line up the keys.
 
 ### What do Sustain, Transpose, and the other controls do?
 
@@ -68,8 +68,12 @@ Help explains every control and everything on the screen. Open it from Settings.
 ### Can I use Settings without touching the screen?
 
 - **Game controller:** Menu opens the main menu, with Songs and Settings. Move with the d-pad or left stick, change a setting with left and right, select with A, go back with B.
-- **Computer keyboard:** arrow keys, Return, and Esc.
+- **Computer keyboard:** Tab or Esc opens the menu. Move with the arrow keys or W, A, S, D. Select with Return or F, and go back with Esc or K.
 - **MIDI keyboard with a stick:** open Settings, then push the stick to move. After that, the far-right key selects and the far-left key goes back.
+
+### Can I play with my computer keyboard?
+
+Yes. The letters are shown on the piano keys. Z and X change octave. To see the whole computer keyboard instead, open Settings > Appearance > Keyboard.
 
 ### What music can I import?
 
@@ -83,7 +87,7 @@ MIDI CT collects nothing. Read the [Privacy Policy](./PRIVACY_POLICY).
 
 **[lowekeyflexin@gmail.com](mailto:lowekeyflexin@gmail.com?subject=MIDI%20CT%20Support)**
 
-Tell us what went wrong and which iPhone, iPad, or Mac you have. Then attach the report from **Settings > Live monitor > Share report**. It lists the app version, your connected devices, and what your keyboard sent. The app never sends it by itself.
+Tell us what went wrong and which iPhone, iPad, or Mac you have. Then attach the report from **Settings > Your keyboard > Live monitor > Share report**. It lists the app version, your connected devices, and what your keyboard sent. The app never sends it by itself.
 
 Aaron Lowe
 
